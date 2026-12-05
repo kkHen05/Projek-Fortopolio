@@ -421,6 +421,9 @@ function openProjectModal(projectId) {
     });
   }
 
+  // Reset posisi scroll ke paling atas setiap kali modal proyek dibuka
+  modalBody.scrollTop = 0;
+
   if (typeof bootstrap !== "undefined" && modalEl) {
     const modalInstance = bootstrap.Modal.getOrCreateInstance(modalEl);
     modalInstance.show();

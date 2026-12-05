@@ -39,7 +39,13 @@ document.addEventListener("DOMContentLoaded", function () {
         return Math.min(1, 1.001 - Math.pow(2, -10 * t));
       },
       smoothWheel: true,
-      touchMultiplier: 1.2
+      touchMultiplier: 1.2,
+      // Izinkan scroll native di dalam Bootstrap Modal atau elemen [data-lenis-prevent]
+      prevent: function (node) {
+        return Boolean(
+          node && node.closest("#projectDetailModal, [data-lenis-prevent]")
+        );
+      }
     });
 
     // Hubungkan event scroll Lenis ke GSAP ScrollTrigger

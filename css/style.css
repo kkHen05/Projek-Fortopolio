@@ -1004,6 +1004,20 @@ a {
 
 .editorial-modal-body {
   padding: 1.5rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-color) transparent;
+}
+
+/* Pastikan batas tinggi modal selalu terjaga agar area isi modal bisa di-scroll */
+#projectDetailModal .modal-dialog-scrollable {
+  max-height: calc(100dvh - 2.5rem);
+}
+
+#projectDetailModal .modal-dialog-scrollable .modal-content {
+  max-height: calc(100dvh - 2.5rem);
 }
 
 .modal-project-preview {
