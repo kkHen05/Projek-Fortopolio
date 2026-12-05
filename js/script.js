@@ -49,7 +49,7 @@ const PROJECTS_DATA = [
   {
     id: 2,
     code: "PROJECT 02",
-    title: "PERSONAL BOOKMARK DASHBOARD",
+    title: "MARKLIST_PERSONAL BOOKMARK",
     category: "Web Development",
     filterGroup: "Web Development",
     image: "assets/images/marklist.png", // Opsional: isi path gambar proyek jika sudah tersedia
