@@ -205,7 +205,7 @@ const PROJECTS_DATA = [
     title: "BRI LIFE INFORMATION SECURITY AUDIT",
     category: "Information Security Audit",
     filterGroup: "Information Security Audit",
-    image: "",
+    image: "assets/images/audit.png",
     icon: "bi-shield-check",
     caption: "COBIT & ISO/IEC 27001 Case Audit",
     techLabel: "Teknologi dan Framework",
